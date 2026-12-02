@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 140" width="900" height="140">
+  <rect width="900" height="140" rx="14" fill="#0c0e14"/>
+  <path d="M40,70 L120,70 L140,40 L160,100 L180,70 L300,70 L320,30 L340,110 L360,70 L520,70 L540,45 L560,95 L580,70 L720,70 L740,50 L760,90 L780,70 L860,70"
+        fill="none" stroke="#f5a524" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round"
+        pathLength="1" stroke-dasharray="1" stroke-dashoffset="1">
+    <animate attributeName="stroke-dashoffset" from="1" to="0" dur="3.5s" repeatCount="indefinite" calcMode="spline" keySplines="0.4 0 0.2 1" keyTimes="0;1"/>
+  </path>
+  <circle r="4" fill="#2dd4bf">
+    <animateMotion dur="3.5s" repeatCount="indefinite" path="M40,70 L120,70 L140,40 L160,100 L180,70 L300,70 L320,30 L340,110 L360,70 L520,70 L540,45 L560,95 L580,70 L720,70 L740,50 L760,90 L780,70 L860,70"/>
+  </circle>
+  <rect x="872" y="58" width="10" height="22" fill="#f5a524">
+    <animate attributeName="opacity" values="1;0;1" dur="1s" repeatCount="indefinite"/>
+  </rect>
+  <text x="40" y="122" font-family="monospace" font-size="13" fill="#8b8f9a">signal received · thanks for reading the log</text>
+</svg>

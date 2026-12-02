@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 700 260" width="700" height="260">
+  <rect width="700" height="260" fill="#0d1117" rx="12"/>
+  <g fill="#161b22" stroke="#30363d" stroke-width="1">
+    <rect x="40" y="40" width="40" height="40"/><rect x="80" y="40" width="40" height="40"/><rect x="120" y="40" width="40" height="40"/><rect x="160" y="40" width="40" height="40"/><rect x="200" y="40" width="40" height="40"/>
+    <rect x="40" y="80" width="40" height="40"/><rect x="80" y="80" width="40" height="40"/><rect x="120" y="80" width="40" height="40"/><rect x="160" y="80" width="40" height="40"/><rect x="200" y="80" width="40" height="40"/>
+    <rect x="40" y="120" width="40" height="40"/><rect x="80" y="120" width="40" height="40"/><rect x="120" y="120" width="40" height="40"/><rect x="160" y="120" width="40" height="40"/><rect x="200" y="120" width="40" height="40"/>
+    <rect x="40" y="160" width="40" height="40"/><rect x="80" y="160" width="40" height="40"/><rect x="120" y="160" width="40" height="40"/><rect x="160" y="160" width="40" height="40"/><rect x="200" y="160" width="40" height="40"/>
+    <rect x="40" y="200" width="40" height="40"/><rect x="80" y="200" width="40" height="40"/><rect x="120" y="200" width="40" height="40"/><rect x="160" y="200" width="40" height="40"/><rect x="200" y="200" width="40" height="40"/>
+  </g>
+  <rect x="40" y="40" width="120" height="120" fill="rgba(88,166,255,0.18)" stroke="#58a6ff" stroke-width="2">
+    <animateTransform attributeName="transform" type="translate" calcMode="discrete" dur="6s" repeatCount="indefinite"
+      values="0,0;40,0;80,0;0,40;40,40;80,40;0,80;40,80;80,80"
+      keyTimes="0;0.111;0.222;0.333;0.444;0.556;0.667;0.778;0.889"/>
+  </rect>
+  <g fill="#161b22" stroke="#30363d" stroke-width="1">
+    <rect x="340" y="40" width="40" height="40"><animate attributeName="fill" values="#161b22;#3fb950;#3fb950;#161b22" keyTimes="0;0.02;0.98;1" dur="6s" repeatCount="indefinite"/></rect>
+    <rect x="380" y="40" width="40" height="40"><animate attributeName="fill" values="#161b22;#161b22;#3fb950;#3fb950;#161b22" keyTimes="0;0.111;0.131;0.98;1" dur="6s" repeatCount="indefinite"/></rect>
+    <rect x="420" y="40" width="40" height="40"><animate attributeName="fill" values="#161b22;#161b22;#3fb950;#3fb950;#161b22" keyTimes="0;0.222;0.242;0.98;1" dur="6s" repeatCount="indefinite"/></rect>
+    <rect x="340" y="80" width="40" height="40"><animate attributeName="fill" values="#161b22;#161b22;#3fb950;#3fb950;#161b22" keyTimes="0;0.333;0.353;0.98;1" dur="6s" repeatCount="indefinite"/></rect>
+    <rect x="380" y="80" width="40" height="40"><animate attributeName="fill" values="#161b22;#161b22;#3fb950;#3fb950;#161b22" keyTimes="0;0.444;0.464;0.98;1" dur="6s" repeatCount="indefinite"/></rect>
+    <rect x="420" y="80" width="40" height="40"><animate attributeName="fill" values="#161b22;#161b22;#3fb950;#3fb950;#161b22" keyTimes="0;0.556;0.576;0.98;1" dur="6s" repeatCount="indefinite"/></rect>
+    <rect x="340" y="120" width="40" height="40"><animate attributeName="fill" values="#161b22;#161b22;#3fb950;#3fb950;#161b22" keyTimes="0;0.667;0.687;0.98;1" dur="6s" repeatCount="indefinite"/></rect>
+    <rect x="380" y="120" width="40" height="40"><animate attributeName="fill" values="#161b22;#161b22;#3fb950;#3fb950;#161b22" keyTimes="0;0.778;0.798;0.98;1" dur="6s" repeatCount="indefinite"/></rect>
+    <rect x="420" y="120" width="40" height="40"><animate attributeName="fill" values="#161b22;#161b22;#3fb950;#3fb950;#161b22" keyTimes="0;0.889;0.909;0.98;1" dur="6s" repeatCount="indefinite"/></rect>
+  </g>
+  <g font-family="monospace" font-size="12" fill="#8b949e">
+    <text x="40" y="30">input 5x5</text>
+    <text x="340" y="30">feature map</text>
+    <text x="40" y="250">3x3 kernel slides, dot products fill the map</text>
+  </g>
+</svg>
