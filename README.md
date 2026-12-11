@@ -110,85 +110,427 @@ I build **CNN architectures** that use convolution and feature extraction, with 
 
 ---
 
-### Experiment Log
 
-> Each experiment records the problem, data, method, result, and takeaway, so every claim can be checked against the repo.
+<div align="center">
 
-**Tracking now:** neural network architectures · computer vision · efficient model tuning · evaluation of ML models
+# 🧪 AI / ML Experiment Lab
 
-<details open>
-<summary><b>EXP-01 · Spotify Mood Clustering</b> &nbsp; 🟢 Public &nbsp; <code>ML · Unsupervised</code></summary>
+**Building intelligent systems. Testing ideas. Measuring results.**
 
-| | |
-| :-- | :-- |
-| **Problem** | Group songs into mood profiles without labels |
-| **Data** | Spotify audio features: valence, energy, tempo, danceability |
-| **Method** | Feature scaling → K-Means and DBSCAN → cluster profiling |
-| **Result** | Silhouette score `YOUR SCORE` at `k = YOUR K` |
-| **Takeaway** | `YOUR INSIGHT`, e.g. which features separate the moods most clearly |
-| **Stack** | `Python` · scikit-learn · Pandas |
-| **Repo** | [spotify-mood-clustering](https://github.com/AsthaPitambarwale/spotify-mood-clustering) |
+<sub>Machine Learning · Deep Learning · Computer Vision · Applied AI</sub>
 
-</details>
+<br/>
 
-<details>
-<summary><b>EXP-02 · Adverse Outcome Analytics</b> &nbsp; 🟢 Public &nbsp; <code>ML · Classification</code></summary>
+<img src="https://img.shields.io/badge/01-AttenSight%20AI-7C3AED?style=for-the-badge"/>
+<img src="https://img.shields.io/badge/02-BhavDrishti-16A34A?style=for-the-badge"/>
+<img src="https://img.shields.io/badge/03-AI%20Portfolio-2563EB?style=for-the-badge"/>
 
-| | |
-| :-- | :-- |
-| **Problem** | Surface patterns linked to adverse outcomes in structured records |
-| **Data** | `YOUR DATASET NAME` · `YOUR ROW COUNT` records |
-| **Method** | EDA → feature engineering → classification baseline → model comparison |
-| **Result** | Best model `YOUR MODEL` · F1 `YOUR SCORE` · ROC-AUC `YOUR SCORE` |
-| **Takeaway** | `YOUR INSIGHT`, e.g. which features drove the predictions |
-| **Stack** | `Python` · scikit-learn · Pandas |
-| **Repo** | [adverse-outcome-analytics](https://github.com/AsthaPitambarwale/adverse-outcome-analytics) |
-
-</details>
-
-<details>
-<summary><b>EXP-03 · AI-Powered CSV Importer</b> &nbsp; 🟢 Shipped &nbsp; <code>AI · Data Pipelines</code></summary>
-
-| | |
-| :-- | :-- |
-| **Problem** | Manual cleaning of messy CSV files takes too long |
-| **Method** | Automated schema inference and type detection on uploaded files |
-| **Result** | `YOUR RESULT`, e.g. columns mapped correctly on `YOUR TEST FILES` |
-| **Stack** | `TypeScript` |
-| **Repo** | [AI-powered-CSV-Importer](https://github.com/AsthaPitambarwale/AI-powered-CSV-Importer) |
-
-</details>
-
-<details>
-<summary><b>EXP-04 · AI-Enhanced Article Processing</b> &nbsp; 🟢 Shipped &nbsp; <code>NLP · Text Classification</code></summary>
-
-| | |
-| :-- | :-- |
-| **Problem** | Organizing a growing article library by hand does not scale |
-| **Method** | Text classification and tagging on article content |
-| **Result** | Pending. Evaluation on a held-out set is the next milestone |
-| **Stack** | `Blade` |
-| **Repo** | [AI-Enhanced-Article-Processing-System](https://github.com/AsthaPitambarwale/AI-Enhanced-Article-Processing-System) |
-
-</details>
-
-<details>
-<summary><b>EXP-05 · AI Portfolio</b> &nbsp; 🟢 Live &nbsp; <code>Web · Showcase</code></summary>
-
-| | |
-| :-- | :-- |
-| **Problem** | Show projects and learning progress in one place |
-| **Method** | Static site built with HTML, CSS, and JavaScript |
-| **Result** | Live and linked from this profile |
-| **Stack** | `HTML` · `CSS` · `JavaScript` |
-| **Links** | [Repo](https://github.com/AsthaPitambarwale/AI-portfolio) · [Live demo](https://ai-portfolio-ruddy-nu.vercel.app) |
-
-</details>
-
-> **Reproducibility rule:** every experiment uses a fixed random seed, a train / validation / test split, and a saved config, so results can be rerun.
+</div>
 
 ---
 
+## 🔬 Featured Projects
+
+<details open>
+<summary><b>01 · 🧠 AttenSight AI — Student Attentiveness Monitoring</b> &nbsp; <img src="https://img.shields.io/badge/LIVE-16A34A?style=flat-square"/></summary>
+
+<br/>
+
+**Deep Learning × Computer Vision**
+
+An AI-powered system designed to monitor and analyze student attentiveness using visual information.
+
+<table>
+<tr>
+<td width="50%">
+
+**THE PROBLEM**
+
+Develop an intelligent approach to understanding student attentiveness through visual analysis.
+
+</td>
+<td width="50%">
+
+**THE APPROACH**
+
+Deep Learning and Computer Vision-based attentiveness monitoring.
+
+</td>
+</tr>
+<tr>
+<td>
+
+**TECHNICAL FOCUS**
+
+- Visual analysis
+- Attention monitoring
+- Model evaluation
+
+</td>
+<td>
+
+**CURRENT RESULT**
+
+Live Streamlit application. Quantitative benchmarking is ongoing.
+
+</td>
+</tr>
+</table>
+
+**Technology**
+
+![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
+![Deep Learning](https://img.shields.io/badge/Deep%20Learning-7C3AED?style=flat-square)
+![Computer Vision](https://img.shields.io/badge/Computer%20Vision-2563EB?style=flat-square)
+
+<div align="center">
+
+<a href="https://github.com/AsthaPitambarwale/attensight-ai">
+<img src="https://img.shields.io/badge/⌘_VIEW_SOURCE-GitHub-181717?style=for-the-badge&logo=github"/>
+</a>
+<a href="https://attensight-ai.streamlit.app/">
+<img src="https://img.shields.io/badge/↗_OPEN_APPLICATION-Live-FF4B4B?style=for-the-badge&logo=streamlit"/>
+</a>
+
+</div>
+</details>
+
+---
+
+<details open>
+<summary><b>02 · 🌾 BhavDrishti — Intelligent Agricultural Decision Support</b> &nbsp; <img src="https://img.shields.io/badge/IN%20DEVELOPMENT-D97706?style=flat-square"/></summary>
+
+<br/>
+
+**Machine Learning × AgriTech × Predictive Analytics**
+
+An ML-based decision-support system designed to help farmers make informed decisions about harvested produce.
+
+<table>
+<tr>
+<td width="50%">
+
+**THE PROBLEM**
+
+Farmers face uncertainty when deciding whether to preserve their produce or sell it, and which market could offer better selling opportunities.
+
+</td>
+<td width="50%">
+
+**THE APPROACH**
+
+Use agricultural and market-related information to develop predictive insights and intelligent selling recommendations.
+
+</td>
+</tr>
+</table>
+
+**Three layers of decision intelligence**
+
+<table>
+<tr>
+<td align="center" width="33%">
+
+### 🌱
+
+**PRESERVE OR SELL**
+
+Support decisions on whether to store produce or sell it.
+
+</td>
+<td align="center" width="33%">
+
+### 📈
+
+**WHEN TO SELL**
+
+Use market-price trends to support selling-time decisions.
+
+</td>
+<td align="center" width="33%">
+
+### 📍
+
+**WHERE TO SELL**
+
+Compare potential markets and identify better selling opportunities.
+
+</td>
+</tr>
+</table>
+
+**Advanced direction**
+
+- Predictive agricultural decision support.
+- Market-price trend analysis.
+- Market comparison and location-aware recommendations.
+- Data-driven insights for selling and storage decisions.
+
+**Technology**
+
+![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
+![Machine Learning](https://img.shields.io/badge/Machine%20Learning-7C3AED?style=flat-square)
+![Data Analytics](https://img.shields.io/badge/Data%20Analytics-0891B2?style=flat-square)
+
+<div align="center">
+
+<a href="#">
+<img src="https://img.shields.io/badge/⌘_VIEW_SOURCE-GitHub-181717?style=for-the-badge&logo=github"/>
+</a>
+<a href="#">
+<img src="https://img.shields.io/badge/↗_LIVE_DEMO-Coming%20Soon-D97706?style=for-the-badge"/>
+</a>
+
+</div>
+</details>
+
+---
+
+<details open>
+<summary><b>03 · 🤖 AI Portfolio — Intelligent Recruiter Interaction</b> &nbsp; <img src="https://img.shields.io/badge/LIVE-16A34A?style=flat-square"/></summary>
+
+<br/>
+
+**Full Stack Development × LLM Integration × Backend Engineering**
+
+An interactive portfolio with database-backed AI-powered recruiter Q&A.
+
+<table>
+<tr>
+<td width="50%">
+
+**THE PROBLEM**
+
+Create a centralized platform where recruiters can explore projects, skills, and experience interactively.
+
+</td>
+<td width="50%">
+
+**THE APPROACH**
+
+Full-stack architecture with an AI-powered question-answering experience backed by structured database information.
+
+</td>
+</tr>
+</table>
+
+**Engineering highlights**
+
+- LLM integration through OpenRouter.
+- Database-backed project information.
+- FastAPI backend and API integration.
+- SQLAlchemy-based database interaction.
+- React frontend and backend integration.
+- PostgreSQL / SQLite support.
+- Deployed application.
+
+**Technology**
+
+![React](https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB)
+![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
+![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white)
+![SQLAlchemy](https://img.shields.io/badge/SQLAlchemy-D71F00?style=flat-square)
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-316192?style=flat-square&logo=postgresql&logoColor=white)
+![OpenRouter](https://img.shields.io/badge/OpenRouter-6366F1?style=flat-square)
+
+<div align="center">
+
+<a href="https://github.com/AsthaPitambarwale/AI-portfolio">
+<img src="https://img.shields.io/badge/⌘_VIEW_SOURCE-GitHub-181717?style=for-the-badge&logo=github"/>
+</a>
+<a href="https://ai-portfolio-ruddy-nu.vercel.app/">
+<img src="https://img.shields.io/badge/↗_VISIT_PORTFOLIO-Live-2563EB?style=for-the-badge&logo=vercel"/>
+</a>
+
+</div>
+</details>
+
+---
+
+## 📊 Earlier Machine Learning Experiments
+
+<details>
+<summary><b>04 · Adverse Outcome Analytics</b> &nbsp; <img src="https://img.shields.io/badge/CLASSIFICATION-2563EB?style=flat-square"/></summary>
+
+**Structured Data · Predictive Analytics · Classification**
+
+| Experiment | Details |
+|:--|:--|
+| Problem | Identify patterns associated with adverse outcomes in structured datasets. |
+| Method | EDA → Feature Engineering → Classification Baseline → Model Comparison |
+| Evaluation | F1-score · ROC-AUC · Model comparison |
+| Takeaway | Investigate influential features and their relationship with predicted outcomes. |
+| Stack | Python · Pandas · Scikit-learn |
+
+[![Repository](https://img.shields.io/badge/VIEW_REPOSITORY-181717?style=flat-square&logo=github)](https://github.com/AsthaPitambarwale/adverse-outcome-analytics)
+
+</details>
+
+<details>
+<summary><b>05 · Spotify Mood Clustering</b> &nbsp; <img src="https://img.shields.io/badge/UNSUPERVISED-7C3AED?style=flat-square"/></summary>
+
+**Unsupervised Learning · Clustering · Dimensionality Reduction**
+
+| Experiment | Details |
+|:--|:--|
+| Problem | Discover groups of songs with similar mood characteristics without predefined labels. |
+| Data | Spotify audio features: valence, energy, tempo and danceability. |
+| Method | Feature Scaling → K-Means → DBSCAN → Cluster Profiling |
+| Evaluation | Silhouette Score · Cluster analysis |
+| Takeaway | Explore how audio characteristics contribute to discovering different music mood profiles. |
+| Stack | Python · Pandas · Scikit-learn |
+
+<div align="center">
+
+[![Repository](https://img.shields.io/badge/VIEW_REPOSITORY-181717?style=flat-square&logo=github)](https://github.com/AsthaPitambarwale/spotify-mood-clustering)
+[![Live App](https://img.shields.io/badge/OPEN_STREAMLIT-FF4B4B?style=flat-square&logo=streamlit)](https://spotify-mood-clustering.streamlit.app/)
+
+</div>
+</details>
+
+---
+
+## 🧰 Technology Stack
+
+<div align="center">
+
+![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
+![Scikit Learn](https://img.shields.io/badge/Scikit--Learn-F7931E?style=for-the-badge&logo=scikitlearn&logoColor=white)
+![TensorFlow](https://img.shields.io/badge/TensorFlow-FF6F00?style=for-the-badge&logo=tensorflow&logoColor=white)
+![OpenCV](https://img.shields.io/badge/OpenCV-5C3EE8?style=for-the-badge&logo=opencv&logoColor=white)
+![Pandas](https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white)
+![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
+![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=for-the-badge&logo=fastapi&logoColor=white)
+![Streamlit](https://img.shields.io/badge/Streamlit-FF4B4B?style=for-the-badge&logo=streamlit&logoColor=white)
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-316192?style=for-the-badge&logo=postgresql&logoColor=white)
+![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
+
+</div>
+
+---
+
+## 📐 Experimentation & Reproducibility
+
+Every ML/DL experiment should document:
+
+- [ ] Dataset source and version
+- [ ] Data preprocessing and feature engineering
+- [ ] Model architecture and configuration
+- [ ] Random seed and experimental setup
+- [ ] Train / validation / test methodology
+- [ ] Evaluation metrics and actual results
+- [ ] Error analysis and observations
+- [ ] Limitations and possible improvements
+
+> **My approach:** Build → Experiment → Evaluate → Analyze → Improve.  
+> Not just building AI applications, but understanding why a particular approach works, where it fails, and how it can be improved.
+
+---
+
+<div align="center">
+
+# 📡 Live Stats
+
+<sub>Activity · Contributions · Languages · Consistency</sub>
+
+<br/>
+
+<img width="49%" src="assets/stats.svg" alt="GitHub contribution, star and commit statistics"/>
+<img width="49%" src="assets/langs.svg" alt="Top programming languages"/>
+
+<br/><br/>
+
+<img width="75%" src="https://streak-stats.demolab.com?user=AsthaPitambarwale&theme=react&hide_border=true" alt="GitHub contribution streak"/>
+
+</div>
+
+---
+
+## 🟢 Status Report
+
+<table>
+<tr>
+<td width="35%">
+
+**CURRENT STATUS**
+
+🟢 Open to opportunities
+
+</td>
+<td>
+
+ML / DL Engineering Roles · AI Projects · Technical Collaborations
+
+</td>
+</tr>
+<tr>
+<td>
+
+**CURRENT RUN**
+
+</td>
+<td>
+
+Clustering and analytics experiments on real-world datasets.
+
+</td>
+</tr>
+<tr>
+<td>
+
+**NEXT EXPERIMENT**
+
+</td>
+<td>
+
+A smaller, well-tuned model for a narrow domain task.
+
+</td>
+</tr>
+<tr>
+<td>
+
+**CONTACT**
+
+</td>
+<td>
+
+LinkedIn · Email
+
+</td>
+</tr>
+</table>
+
+---
+
+<div align="center">
+
+### Have an interesting AI/ML problem?
+
+**Let's build something meaningful.**
+
+<a href="https://www.linkedin.com/in/astha-pitambarwale-a32028316/">
+<img src="https://img.shields.io/badge/CONNECT_ON-LINKEDIN-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/>
+</a>
+&nbsp;
+<a href="mailto:asthapitambarwale@gmail.com">
+<img src="https://img.shields.io/badge/GET_IN_TOUCH-EMAIL-EA4335?style=for-the-badge&logo=gmail&logoColor=white"/>
+</a>
+
+<br/><br/>
+
+<img src="assets/footer.svg" width="100%" alt="Animated experiment lab closing signal"/>
+
+<br/>
+
+<sub>BUILD · EXPERIMENT · EVALUATE · IMPROVE</sub>
+
+<br/>
+
+<sub>Experiment log closed · `v3.3` · Always learning, always building.</sub>
+
+</div>
+---
 ### Live Stats
 
 <div align="center">
