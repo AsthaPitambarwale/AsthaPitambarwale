@@ -110,172 +110,104 @@ I build **CNN architectures** that use convolution and feature extraction, with 
 
 ---
 
-<div align="center">
+## 🗺️ Featured Experiments
 
-# 🧪 AI / ML EXPERIMENT LAB
+Each project below follows the same pipeline: **problem → approach → status**. Click any node in the map to open its repo.
 
-### <code>BUILD</code> · <code>EXPERIMENT</code> · <code>EVALUATE</code> · <code>IMPROVE</code>
+```mermaid
+flowchart LR
+    subgraph DL["Deep Learning & Vision"]
+        AS["AttenSight AI"]
+    end
+    subgraph ML["Machine Learning"]
+        BD["BhavDrishti"]
+        AM["Adverse Outcome Analytics"]
+        SM["Spotify Mood Clustering"]
+    end
+    subgraph FS["Full Stack & LLM"]
+        AP["AI Portfolio"]
+    end
+    click AS "https://github.com/AsthaPitambarwale/attensight-ai" _blank
+    click AM "https://github.com/AsthaPitambarwale/adverse-outcome-analytics" _blank
+    click SM "https://github.com/AsthaPitambarwale/spotify-mood-clustering" _blank
+    click AP "https://github.com/AsthaPitambarwale/AI-portfolio" _blank
+    classDef live fill:#0c0e14,stroke:#16a34a,color:#f2ead8
+    classDef dev fill:#0c0e14,stroke:#d97706,color:#f2ead8
+    classDef done fill:#0c0e14,stroke:#2dd4bf,color:#f2ead8
+    class AS,AP live
+    class BD dev
+    class AM,SM done
+```
 
-**Turning ideas into intelligent systems through practical experimentation.**
+#### 🧠 AttenSight AI
 
-Machine Learning · Deep Learning · Computer Vision · Applied AI
+```text
+PROBLEM   Monitor student attentiveness from visual input
+APPROACH  Deep learning and computer vision
+STATUS    Live on Streamlit · quantitative benchmarking ongoing
+STACK     Python · Deep Learning · Computer Vision
+```
 
-<br/>
+<a href="https://github.com/AsthaPitambarwale/attensight-ai"><img src="https://img.shields.io/badge/SOURCE-GitHub-181717?style=flat-square&logo=github&logoColor=white"/></a>
+<a href="https://attensight-ai.streamlit.app/"><img src="https://img.shields.io/badge/LIVE%20DEMO-Streamlit-FF4B4B?style=flat-square&logo=streamlit&logoColor=white"/></a>
 
-<img src="https://img.shields.io/badge/FOCUS-Machine%20Learning-7C3AED?style=for-the-badge&logo=scikitlearn&logoColor=white"/>
-<img src="https://img.shields.io/badge/FOCUS-Deep%20Learning-2563EB?style=for-the-badge&logo=pytorch&logoColor=white"/>
-<img src="https://img.shields.io/badge/FOCUS-Computer%20Vision-0891B2?style=for-the-badge&logo=opencv&logoColor=white"/>
-<img src="https://img.shields.io/badge/FOCUS-Applied%20AI-D97706?style=for-the-badge&logo=openai&logoColor=white"/>
+#### 🌾 BhavDrishti
 
-<br/><br/>
+```text
+PROBLEM   Help farmers decide whether to store produce or sell it, and where
+APPROACH  ML-based decision support: sell-or-preserve, timing, and market comparison
+STATUS    In development
+STACK     Python · Machine Learning · Data Analytics
+```
 
-**CURRENT RESEARCH INTERESTS**
+<a href="#"><img src="https://img.shields.io/badge/SOURCE-COMING%20SOON-64748B?style=flat-square&logo=github&logoColor=white"/></a>
+<a href="#"><img src="https://img.shields.io/badge/DEMO-COMING%20SOON-64748B?style=flat-square"/></a>
 
-Neural Network Architectures · Model Optimization · Predictive Analytics ·
-Computer Vision · Intelligent Decision Support
+#### 🤖 AI Portfolio
 
-</div>
+```text
+PROBLEM   Give recruiters one place to explore projects and ask questions
+APPROACH  Full-stack app with database-backed, LLM-powered Q&A
+STATUS    Live
+STACK     React · FastAPI · SQLAlchemy · PostgreSQL / SQLite · OpenRouter
+```
 
----
-
-## 🔬 Featured Experiments
-
-A collection of projects documenting the problem, technical approach, implementation choices, and learning outcomes.
-
-### 🧠 EXP-01 · AttenSight AI
-
-**Student Attentiveness Monitoring using Deep Learning & Computer Vision**
-
-<p>
-<img src="https://img.shields.io/badge/DEEP%20LEARNING-7C3AED?style=flat-square"/>
-<img src="https://img.shields.io/badge/COMPUTER%20VISION-2563EB?style=flat-square"/>
-<img src="https://img.shields.io/badge/STATUS-LIVE-16A34A?style=flat-square"/>
-</p>
-
-<details open>
-<summary><b>Explore experiment</b> · Problem, approach and implementation</summary>
-
-| Experiment Area | Details |
-|:---|:---|
-| **Problem** | Monitor and analyze student attentiveness using visual information. |
-| **Approach** | Deep Learning and Computer Vision-based attentiveness monitoring. |
-| **Focus** | Visual analysis · Attention monitoring · Model evaluation |
-| **Current Result** | Live Streamlit application; quantitative benchmarking is ongoing. |
-| **Technology** | Python · Deep Learning · Computer Vision |
-
-**Project links**
-
-<a href="https://github.com/AsthaPitambarwale/attensight-ai"><img src="https://img.shields.io/badge/SOURCE%20CODE-GitHub-181717?style=for-the-badge&logo=github&logoColor=white"/></a>
-<a href="https://attensight-ai.streamlit.app/"><img src="https://img.shields.io/badge/TRY%20LIVE-Streamlit-FF4B4B?style=for-the-badge&logo=streamlit&logoColor=white"/></a>
-
-</details>
-
----
-
-### 🌾 EXP-02 · BhavDrishti
-
-**Machine Learning-based Agricultural Decision Support System**
-
-<p>
-<img src="https://img.shields.io/badge/DOMAIN-AGRITECH-15803D?style=flat-square"/>
-<img src="https://img.shields.io/badge/CORE-MACHINE%20LEARNING-2563EB?style=flat-square"/>
-<img src="https://img.shields.io/badge/STATUS-IN%20DEVELOPMENT-D97706?style=flat-square"/>
-</p>
-
-<details open>
-<summary><b>Explore experiment</b> · Agricultural decision intelligence</summary>
-
-| Experiment Area | Details |
-|:---|:---|
-| **Problem** | Farmers need to decide whether to preserve harvested produce or sell it, and identify where to sell for better market opportunities. |
-| **Objective** | Develop an ML-powered decision-support system for agricultural selling decisions. |
-| **Core Intelligence** | Predictive insights to support Sell vs. Preserve decisions. |
-| **Market Intelligence** | Price trend analysis and comparison of potential selling markets. |
-| **Advanced Direction** | Market-aware recommendations · Selling-time insights · Location-aware market suggestions. |
-| **Technology** | Python · Machine Learning · Data Analytics |
-
-**Three layers of decision intelligence**
-
-| Decision Layer | Intended Purpose |
-|:---|:---|
-| 🌱 **Preserve or Sell** | Support the decision to store produce or sell it. |
-| 📈 **When to Sell** | Use market trends to support selling-time decisions. |
-| 📍 **Where to Sell** | Compare potential markets and identify better selling opportunities. |
-
-**Project links**
-
-<a href="#"><img src="https://img.shields.io/badge/REPOSITORY-COMING%20SOON-181717?style=for-the-badge&logo=github&logoColor=white"/></a>
-<a href="#"><img src="https://img.shields.io/badge/DEMO-COMING%20SOON-64748B?style=for-the-badge"/></a>
-
-</details>
+<a href="https://github.com/AsthaPitambarwale/AI-portfolio"><img src="https://img.shields.io/badge/SOURCE-GitHub-181717?style=flat-square&logo=github&logoColor=white"/></a>
+<a href="https://ai-portfolio-ruddy-nu.vercel.app/"><img src="https://img.shields.io/badge/LIVE%20SITE-Vercel-000000?style=flat-square&logo=vercel&logoColor=white"/></a>
 
 ---
 
-### 🤖 EXP-03 · AI Portfolio
-
-**AI-powered Portfolio & Intelligent Recruiter Interaction System**
-
-<p>
-<img src="https://img.shields.io/badge/FULL%20STACK-2563EB?style=flat-square"/>
-<img src="https://img.shields.io/badge/LLM%20INTEGRATION-7C3AED?style=flat-square"/>
-<img src="https://img.shields.io/badge/STATUS-LIVE-16A34A?style=flat-square"/>
-</p>
-
-<details open>
-<summary><b>Explore experiment</b> · Full-stack AI application</summary>
-
-| Experiment Area | Details |
-|:---|:---|
-| **Problem** | Create a centralized portfolio where recruiters can explore projects and ask questions about the candidate's work. |
-| **Approach** | Full-stack application with database-backed AI-powered recruiter Q&A. |
-| **AI Integration** | OpenRouter-based LLM integration for contextual project-related responses. |
-| **Backend** | FastAPI · SQLAlchemy · API architecture. |
-| **Database** | PostgreSQL / SQLite for persistent project information. |
-| **Advancements** | Database-backed knowledge · AI recruiter interaction · Frontend-backend integration · Deployment. |
-| **Technology** | React · FastAPI · Python · SQLAlchemy · PostgreSQL · SQLite · OpenRouter |
-
-**Project links**
-
-<a href="https://github.com/AsthaPitambarwale/AI-portfolio"><img src="https://img.shields.io/badge/SOURCE%20CODE-GitHub-181717?style=for-the-badge&logo=github&logoColor=white"/></a>
-<a href="https://ai-portfolio-ruddy-nu.vercel.app/"><img src="https://img.shields.io/badge/VISIT%20PORTFOLIO-LIVE-0A66C2?style=for-the-badge&logo=vercel&logoColor=white"/></a>
-
-</details>
-
----
-
-## 📚 Earlier Machine Learning Experiments
+## 📚 Earlier Experiments
 
 <details>
-<summary><b>EXP-04 · Adverse Outcome Analytics</b> — Classification & Predictive Analytics</summary>
+<summary><b>EXP-04 · Adverse Outcome Analytics</b> &nbsp;·&nbsp; Classification & predictive analytics</summary>
 
-**Problem:** Identify patterns associated with adverse outcomes in structured datasets.
+```text
+PROBLEM   Identify patterns linked to adverse outcomes in structured data
+METHOD    EDA → feature engineering → classification baseline → model comparison
+METRICS   F1-score · ROC-AUC
+TAKEAWAY  Which features most influence the predicted outcome
+STACK     Python · Pandas · scikit-learn
+```
 
-| Area | Details |
-|:---|:---|
-| **Method** | EDA → Feature Engineering → Classification Baseline → Model Comparison |
-| **Evaluation** | F1-score · ROC-AUC · Model comparison |
-| **Takeaway** | Investigate influential features and their relationship with predicted outcomes. |
-| **Stack** | Python · Pandas · Scikit-learn |
-
-<a href="https://github.com/AsthaPitambarwale/adverse-outcome-analytics"><img src="https://img.shields.io/badge/VIEW%20PROJECT-GitHub-181717?style=for-the-badge&logo=github&logoColor=white"/></a>
+<a href="https://github.com/AsthaPitambarwale/adverse-outcome-analytics"><img src="https://img.shields.io/badge/SOURCE-GitHub-181717?style=flat-square&logo=github&logoColor=white"/></a>
 
 </details>
 
 <details>
-<summary><b>EXP-05 · Spotify Mood Clustering</b> — Unsupervised Learning</summary>
+<summary><b>EXP-05 · Spotify Mood Clustering</b> &nbsp;·&nbsp; Unsupervised learning</summary>
 
-**Problem:** Discover groups of songs with similar mood characteristics without predefined labels.
+```text
+PROBLEM   Group songs into mood profiles without predefined labels
+DATA      Spotify audio features: valence, energy, tempo, danceability
+METHOD    Feature scaling → K-Means → DBSCAN → cluster profiling
+METRICS   Silhouette score · cluster analysis
+TAKEAWAY  How audio characteristics separate mood profiles
+STACK     Python · Pandas · scikit-learn
+```
 
-| Area | Details |
-|:---|:---|
-| **Data** | Spotify audio features: valence, energy, tempo and danceability. |
-| **Method** | Feature Scaling → K-Means → DBSCAN → Cluster Profiling |
-| **Evaluation** | Silhouette Score · Cluster analysis |
-| **Takeaway** | Explore how audio characteristics contribute to discovering different music mood profiles. |
-| **Stack** | Python · Pandas · Scikit-learn |
-
-<a href="https://github.com/AsthaPitambarwale/spotify-mood-clustering"><img src="https://img.shields.io/badge/SOURCE%20CODE-GitHub-181717?style=for-the-badge&logo=github&logoColor=white"/></a>
-<a href="https://spotify-mood-clustering.streamlit.app/"><img src="https://img.shields.io/badge/TRY%20LIVE-Streamlit-FF4B4B?style=for-the-badge&logo=streamlit&logoColor=white"/></a>
+<a href="https://github.com/AsthaPitambarwale/spotify-mood-clustering"><img src="https://img.shields.io/badge/SOURCE-GitHub-181717?style=flat-square&logo=github&logoColor=white"/></a>
+<a href="https://spotify-mood-clustering.streamlit.app/"><img src="https://img.shields.io/badge/LIVE%20DEMO-Streamlit-FF4B4B?style=flat-square&logo=streamlit&logoColor=white"/></a>
 
 </details>
 
@@ -315,13 +247,13 @@ A collection of projects documenting the problem, technical approach, implementa
 
 <div align="center">
 
-| Phase | What I Do |
+| Phase | What I do |
 |:---:|:---|
-| **01 · Understand** | Define the problem and inspect the data. |
-| **02 · Prepare** | Clean data and engineer useful features. |
-| **03 · Build** | Establish a baseline and train models. |
-| **04 · Evaluate** | Measure performance using suitable metrics. |
-| **05 · Improve** | Analyze errors, tune and document learnings. |
+| **01 · Understand** | Define the problem and inspect the data |
+| **02 · Prepare** | Clean data and engineer useful features |
+| **03 · Build** | Establish a baseline and train models |
+| **04 · Evaluate** | Measure performance with suitable metrics |
+| **05 · Improve** | Analyze errors, tune, and document learnings |
 
 **Every experiment should be reproducible.**
 
@@ -359,11 +291,11 @@ A collection of projects documenting the problem, technical approach, implementa
 
 <div align="center">
 
-| SIGNAL | CURRENT READING |
+| Signal | Current reading |
 |:---|:---|
 | 🟢 **Availability** | Open to ML / DL engineering roles and collaborations |
-| 🧠 **Current Focus** | Neural networks · Computer Vision · ML experiments |
-| 🔭 **Next Direction** | Better model optimization and practical AI systems |
+| 🧠 **Current focus** | Neural networks · computer vision · ML experiments |
+| 🔭 **Next direction** | Better model optimization and practical AI systems |
 | 🤝 **Collaboration** | Interested in meaningful AI / ML projects |
 
 </div>
@@ -386,6 +318,6 @@ A collection of projects documenting the problem, technical approach, implementa
 
 <img src="assets/footer.svg" alt="Animated signal line closing the experiment log" width="100%"/>
 
-<sub>Experimenting with purpose · Learning through evidence · `v4.0`</sub>
+<sub>Experimenting with purpose · Learning through evidence · `v4.1`</sub>
 
 </div>
